@@ -1,0 +1,1630 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House of DiNoia Inc | Hospitality, New York since 1984</title>
+<meta name="description" content="House of DiNoia Inc connects you to the world of hospitality: sales and business development for restaurants and hotels, from New York since 1984.">
+<link rel="canonical" href="https://www.houseofdinoia.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="House of DiNoia Inc">
+<meta property="og:url" content="https://www.houseofdinoia.com/">
+<meta property="og:title" content="House of DiNoia Inc">
+<meta property="og:description" content="We connect you to the world of hospitality.">
+<meta property="og:image" content="https://www.houseofdinoia.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F1F2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#40091F">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"House of DiNoia Inc","url":"https://www.houseofdinoia.com/","email":"info@houseofdinoia.com","sameAs":["https://www.instagram.com/pascaldinoia","https://www.facebook.com/100054524257453","https://x.com/pascalpicks","https://www.linkedin.com/in/PascalDiNoia"]}</script>
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..700;1,300..700&display=swap">
+<style>
+/* Layout: a magazine cover that scrolls into a menu. Flush left on a 12-column grid,
+   one oversized Didone line per section, running text held to a 36rem measure.
+   Paper objects (tags, place cards, the message card) are square; controls are round. */
+:root{
+  --bg:#F5F1F2;            /* starched linen */
+  --bg-deep:#E9E0E4;
+  --surface:#ECE4E7;       /* pressed fold */
+  --paper:#FFFFFF;         /* tags, place cards, message card */
+  --on-paper:#3A0A1B;
+  --on-paper-muted:#7A5661;
+  --paper-signal:#A8123A;
+  --ink:#3A0A1B;           /* bordeaux */
+  --muted:#7A5661;
+  --line:#D8C9CE;
+  --signal:#A8123A;        /* claret: links, arcs, focus */
+  --highlight:#DDF247;     /* chartreuse */
+  --on-highlight:#2A0613;
+  --cta-bg:#3A0A1B;
+  --cta-fg:#F5F1F2;
+  --cta-hover-bg:#DDF247;
+  --cta-hover-fg:#2A0613;
+  --globe-a:#FFFFFF;
+  --globe-b:#E0D2D8;
+  --globe-dot:#3A0A1B;
+  --globe-glow:168,18,58;
+  --shade:58,10,27;
+  --display:"Bodoni Moda","Didot","Bodoni 72","Bodoni MT",Georgia,serif;
+  --text:"Jost","Futura","Avenir Next","Century Gothic",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#40091F; --bg-deep:#2A0613; --surface:#531029;
+    --paper:#F5F1F2; --on-paper:#2A0613; --on-paper-muted:#6B4552; --paper-signal:#A8123A;
+    --ink:#F7EEF0; --muted:#D3AFBA; --line:#6B2238;
+    --signal:#DDF247; --highlight:#DDF247; --on-highlight:#2A0613;
+    --cta-bg:#DDF247; --cta-fg:#2A0613; --cta-hover-bg:#F7EEF0; --cta-hover-fg:#2A0613;
+    --globe-a:#6A1837; --globe-b:#2C0614; --globe-dot:#F7EEF0; --globe-glow:221,242,71;
+    --shade:14,0,5;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#40091F; --bg-deep:#2A0613; --surface:#531029;
+  --paper:#F5F1F2; --on-paper:#2A0613; --on-paper-muted:#6B4552; --paper-signal:#A8123A;
+  --ink:#F7EEF0; --muted:#D3AFBA; --line:#6B2238;
+  --signal:#DDF247; --highlight:#DDF247; --on-highlight:#2A0613;
+  --cta-bg:#DDF247; --cta-fg:#2A0613; --cta-hover-bg:#F7EEF0; --cta-hover-fg:#2A0613;
+  --globe-a:#6A1837; --globe-b:#2C0614; --globe-dot:#F7EEF0; --globe-glow:221,242,71;
+  --shade:14,0,5;
+  color-scheme:dark;
+}
+
+/* ---------- base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.6 var(--text);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+body::after{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3,h4,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+[id]{scroll-margin-top:5.5rem}
+::selection{background:var(--highlight);color:var(--on-highlight)}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){z-index:2}
+
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-999rem;top:0}
+.skip:focus{left:16px;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:100;padding:.6rem 1rem;background:var(--highlight);color:var(--on-highlight);border-radius:999px}
+
+.wrap{width:min(100% - clamp(0px, 7vw - 28px, 112px), 1440px);margin-inline:auto;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+.band{padding-block:clamp(4.5rem,10vw,9.5rem)}
+.band--tail{padding-bottom:clamp(2rem,4vw,3.5rem)}
+.band--head{padding-top:0}
+
+/* ---------- type ---------- */
+.h2{font:500 clamp(2.6rem,1.2rem + 6.2vw,6.5rem)/.95 var(--display);letter-spacing:-.022em;text-wrap:balance}
+.h2--sm{font-size:clamp(2.4rem,1.4rem + 3.4vw,4.5rem)}
+.h3{font:500 clamp(2rem,1.3rem + 2.6vw,3.6rem)/1.02 var(--display);letter-spacing:-.016em;text-wrap:balance}
+.copy{max-width:36rem}
+.copy + .copy{margin-top:1em}
+
+.link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em;text-decoration-color:var(--signal);transition:color .2s}
+.link:hover{color:var(--signal)}
+.textbtn{padding:0;border:0;background:none;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em;text-decoration-color:currentColor}
+
+/* ---------- controls ---------- */
+.btn{--b:var(--ink);--f:var(--ink);--g:transparent;
+  display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.5rem 1.3rem;
+  border:1.5px solid var(--b);border-radius:999px;background:var(--g);color:var(--f);
+  font:500 1rem/1.1 var(--text);text-decoration:none;white-space:nowrap;cursor:pointer;
+  transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .25s var(--ease)}
+.btn:hover{--g:var(--ink);--f:var(--bg)}
+.btn:active{transform:scale(.97)}
+.btn--cta{--b:var(--cta-bg);--g:var(--cta-bg);--f:var(--cta-fg)}
+.btn--cta:hover{--b:var(--ink);--g:var(--cta-hover-bg);--f:var(--cta-hover-fg)}
+.btn--lg{min-height:3.25rem;padding-inline:1.7rem;font-size:1.0625rem}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);
+  border-bottom:1px solid transparent;transition:border-color .3s}
+@supports (backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px)){
+  .top{background:color-mix(in srgb,var(--bg) 80%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3)}
+}
+.top.is-stuck{border-bottom-color:var(--line)}
+.top__in{display:flex;align-items:center;gap:1.25rem;min-height:4.25rem}
+.brand{font:italic 500 1.4rem/1 var(--display);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:clamp(.9rem,1.5vw,1.75rem);margin-left:auto;font-size:1rem}
+.nav a{position:relative;padding:.4rem 0;text-decoration:none}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:.15rem;height:1.5px;background:var(--signal);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
+.top__tools{display:flex;align-items:center;gap:.75rem;margin-left:clamp(.5rem,1.5vw,1.5rem)}
+.menu-btn{display:none}
+
+.mode{display:inline-grid;grid-template-columns:1fr 1fr;position:relative;padding:3px;border:1.5px solid var(--ink);border-radius:999px;background:transparent;font:500 .875rem/1 var(--text);cursor:pointer}
+.mode span{position:relative;z-index:1;padding:.45rem .7rem;text-align:center;transition:color .3s}
+.mode::before{content:"";position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:var(--ink);transition:transform .35s var(--ease)}
+.mode[aria-checked="true"]::before{transform:translateX(100%)}
+.mode[aria-checked="false"] span:first-child,.mode[aria-checked="true"] span:last-child{color:var(--bg)}
+
+@media (max-width:1299px){
+  .nav{display:none}
+  .top__tools{margin-left:auto}
+  .menu-btn{display:inline-flex}
+}
+@media (max-width:899px){
+  .top__cta{display:none}
+}
+@media (max-width:479px){
+  .top__in{gap:.5rem;min-height:3.75rem}
+  .top__tools{gap:.45rem}
+  .brand{font-size:1.15rem}
+  .mode{font-size:.75rem}
+  .mode span{padding:.42rem .5rem}
+  .menu-btn{min-height:2.4rem;padding-inline:.85rem;font-size:.9375rem}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;overflow:clip;padding-block:clamp(1.25rem,2.4vw,2.5rem) clamp(3rem,6vw,6rem)}
+.hero::before{content:"";position:absolute;right:-12%;top:-18%;width:min(76vw,1100px);aspect-ratio:1/1;background:radial-gradient(closest-side,var(--surface),transparent);pointer-events:none}
+.hero__grid{--bleed:clamp(1rem,5vw,5.5rem);position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:auto 1fr;column-gap:1.5rem;align-items:start}
+.masthead{grid-column:1/-1;grid-row:1;position:relative;z-index:1;font-family:var(--display);line-height:.8;white-space:nowrap;-webkit-user-select:none;user-select:none;pointer-events:none}
+.masthead--ghost{position:absolute;inset:0 auto auto 0;z-index:3;opacity:.3}
+.masthead__of{display:block;font-style:italic;font-weight:400;font-size:clamp(1.7rem,5.2vw,5rem);letter-spacing:-.01em;margin:0 0 .16em .06em}
+.masthead__name{display:block;font-weight:500;font-size:clamp(5.4rem,min(22.5vw,40vh),21rem);letter-spacing:-.03em;margin-left:-.04em;padding-bottom:.06em}
+.hero__globe{grid-column:7/-1;grid-row:1/span 2;justify-self:end;position:relative;z-index:2;width:min(54vw,740px,92vh);margin-right:calc(-1 * var(--bleed))}
+#globe{display:block;width:100%;aspect-ratio:1/1;touch-action:pan-y;cursor:grab}
+.readout{position:absolute;top:1.5%;right:var(--bleed);z-index:4;text-align:right;pointer-events:none}
+.readout__name{font:italic 400 clamp(1.4rem,1rem + 1vw,1.9rem)/1.1 var(--display)}
+.readout__note{font-size:.9375rem;line-height:1.35;color:var(--muted);font-variant-numeric:tabular-nums}
+.places{position:relative;z-index:4;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.45rem;margin-top:-6%;padding-right:var(--bleed)}
+.chip{padding:.42rem .8rem;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);font:500 .9375rem/1.15 var(--text);cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.hero__copy{grid-column:1/span 6;grid-row:2;position:relative;z-index:4;display:grid;gap:1.25rem;justify-items:start;padding-top:clamp(1.25rem,2.4vw,2.5rem)}
+.hero h1{font:500 clamp(2.1rem,1.2rem + 2.7vw,3.6rem)/1.03 var(--display);letter-spacing:-.016em;max-width:13ch;text-wrap:balance}
+.lede{max-width:27rem;font-size:clamp(1.125rem,1rem + .45vw,1.35rem);line-height:1.45;color:var(--muted)}
+.hero__cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;padding-top:.35rem}
+
+@media (max-width:819px){
+  .hero__grid{display:block}
+  .masthead__name{font-size:26.5vw}
+  .hero__globe{width:min(96vw,500px);margin:-13vw calc(-1 * var(--bleed)) 0 auto}
+  .readout{position:static;text-align:left;margin-top:-5%}
+  .places{justify-content:flex-start;margin-top:.9rem}
+  .hero__copy{padding-top:2rem}
+  .hero h1{max-width:none}
+}
+
+/* ---------- highlights: hang tags on a rail ---------- */
+.rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(2.5rem,6vw,5rem)}
+.rail > li{display:flex;justify-content:center;border-top:3px solid var(--ink);padding:0 clamp(.5rem,.8vw,.75rem) 1.75rem}
+.hang{--tilt:var(--t,0deg);position:relative;width:100%;max-width:15.5rem;margin-top:2.4rem;transform-origin:50% -2.4rem;transform:rotate(var(--tilt,0deg));filter:drop-shadow(0 14px 16px rgba(var(--shade),.3))}
+.hang__string{position:absolute;z-index:1;left:50%;top:-2.4rem;width:1.5px;height:3.95rem;margin-left:-.75px;background:var(--muted)}
+.tag{position:relative;min-height:13.5rem;padding:3.4rem 1.1rem 1.5rem;background:var(--paper);color:var(--on-paper);
+  clip-path:polygon(22% 0,78% 0,100% 2.2rem,100% 100%,0 100%,0 2.2rem);
+  font:500 clamp(1.3rem,1rem + .7vw,1.6rem)/1.12 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.tag::before{content:"";position:absolute;top:1.1rem;left:50%;width:.9rem;height:.9rem;margin-left:-.45rem;border-radius:50%;background:var(--bg);box-shadow:inset 0 1px 2px rgba(var(--shade),.4)}
+@keyframes swing{
+  0%{transform:rotate(var(--tilt,0deg))}
+  22%{transform:rotate(calc(var(--tilt,0deg) + 7deg))}
+  48%{transform:rotate(calc(var(--tilt,0deg) - 4.5deg))}
+  72%{transform:rotate(calc(var(--tilt,0deg) + 2deg))}
+  100%{transform:rotate(var(--tilt,0deg))}
+}
+.hang.is-swinging{animation:swing 1.2s ease-in-out}
+@media (hover:hover){.hang:hover{animation:swing 1.2s ease-in-out}}
+@media (max-width:1199px){.tag{min-height:11rem}}
+@media (max-width:759px){.rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:619px){.hang{--tilt:calc(var(--t,0deg) * .5)} .tag{min-height:11.5rem;padding-inline:.85rem}}
+
+/* ---------- expertise ---------- */
+.duo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.5rem;align-items:start;margin-top:clamp(2.5rem,6vw,5rem)}
+.duo > :first-child{grid-column:1/span 6}
+.duo > :last-child{grid-column:8/-1}
+.since{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:1.5rem;margin-top:clamp(4rem,9vw,8rem)}
+.since__year{grid-column:1/span 7;grid-row:1;font:500 clamp(7rem,25vw,23rem)/.8 var(--display);letter-spacing:-.05em;margin-left:-.03em;
+  color:var(--bg);-webkit-text-stroke:max(2px,.008em) var(--line);paint-order:stroke fill;-webkit-user-select:none;user-select:none}
+.since__story{grid-column:8/-1;grid-row:1/span 2;align-self:center;display:grid;gap:1.25rem}
+.since__phone{grid-column:2/span 4;grid-row:2;position:relative;z-index:1;margin-top:clamp(-7rem,-8vw,-2.5rem);display:grid;gap:1rem;justify-items:start}
+.phone{width:min(100%,20.5rem);display:grid;gap:.9rem;padding:1.15rem;border:1px solid var(--line);border-radius:1.6rem;background:var(--surface);box-shadow:0 34px 60px -34px rgba(var(--shade),.6)}
+.phone__screen{display:block;min-height:3.1rem;padding:.65rem 1rem;border-radius:.7rem;background:var(--bg-deep);font:500 1.45rem/1.25 var(--display);letter-spacing:.03em;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone__screen[data-state="ok"]{background:var(--highlight);color:var(--on-highlight)}
+.phone__keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+.key{display:grid;place-content:center;justify-items:center;gap:.1rem;aspect-ratio:4/3;border:1px solid var(--line);border-radius:.85rem;background:var(--bg);cursor:pointer;transition:background-color .15s,color .15s,transform .15s}
+.key b{font:500 1.55rem/1 var(--text)}
+.key i{font:500 .625rem/1 var(--text);font-style:normal;letter-spacing:.14em;color:var(--muted);min-height:.65rem}
+.key:active,.key.is-lit{background:var(--highlight);color:var(--on-highlight);transform:scale(.96)}
+.key:active i,.key.is-lit i{color:var(--on-highlight)}
+.phone__foot{display:flex;justify-content:space-between;font-size:.9375rem;color:var(--muted)}
+.phone__note{max-width:20.5rem;font-size:.9375rem;line-height:1.45;color:var(--muted)}
+.phone__note strong{color:var(--ink);font-weight:500}
+.joy{margin-top:clamp(4rem,9vw,8rem)}
+.marquee{overflow:hidden;padding-block:.5rem clamp(1.5rem,4vw,3rem)}
+.marquee__track{display:flex;width:max-content;animation:slide 44s linear infinite}
+.marquee__track span{padding-right:.4em;font:italic 400 clamp(4.5rem,15vw,14rem)/1.05 var(--display);letter-spacing:-.02em;white-space:nowrap}
+.marquee__track span:nth-child(even){color:var(--bg);-webkit-text-stroke:max(1.6px,.014em) var(--ink);paint-order:stroke fill}
+.marquee:hover .marquee__track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.joy .duo{margin-top:0}
+.joy__copy{display:grid;gap:1.5rem;justify-items:start}
+@media (max-width:859px){
+  .duo{display:block}
+  .duo > :last-child{margin-top:1.25rem}
+  .since{display:block}
+  .since__year{font-size:34vw}
+  .since__story{margin-top:1rem}
+  .since__phone{margin-top:2.25rem}
+}
+
+/* ---------- chapters ---------- */
+.chapter-open{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:1.5rem;align-items:end}
+.chapter-open .chapter__no{grid-column:1/span 2}
+.chapter-open .h2{grid-column:3/-1}
+.since__story .copy + .copy{margin-top:0}
+.chapters{margin:0;padding:0;list-style:none;border-bottom:1px solid var(--line)}
+.chapter{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.25rem 1.5rem;align-items:start;padding-block:clamp(2.5rem,5.5vw,5rem);border-top:1px solid var(--line)}
+.chapter__no{grid-column:1/span 2;font:500 clamp(4.5rem,9.5vw,9.5rem)/.8 var(--display);letter-spacing:-.04em;color:var(--bg);-webkit-text-stroke:max(1.5px,.016em) var(--ink);paint-order:stroke fill;transition:color .35s var(--ease);-webkit-user-select:none;user-select:none}
+.chapter__head{grid-column:3/span 5;display:grid;gap:.8rem;min-width:0}
+.chapter__name{font:500 clamp(2.2rem,1.4rem + 3vw,4.25rem)/1 var(--display);letter-spacing:-.02em}
+.chapter__line{font:italic 400 clamp(1.3rem,1.1rem + .8vw,1.75rem)/1.2 var(--display);color:var(--signal);text-wrap:balance}
+.chapter__body{grid-column:8/-1;display:grid;gap:1em;justify-items:start;min-width:0}
+.chapter__body p{max-width:36rem}
+@media (hover:hover){.chapter:hover .chapter__no{color:var(--signal)}}
+@media (max-width:859px){
+  .chapter-open,.chapter{grid-template-columns:auto minmax(0,1fr);column-gap:1rem}
+  .chapter-open .chapter__no,.chapter__no{grid-column:1;font-size:4.25rem}
+  .chapter-open .h2,.chapter__head{grid-column:2}
+  .chapter__body{grid-column:1/-1}
+}
+
+/* ---------- services ---------- */
+.services__head{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem;margin-top:clamp(1.75rem,4vw,3rem)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter{padding:.5rem 1rem;border:1.5px solid var(--line);border-radius:999px;background:transparent;font:500 .9375rem/1.15 var(--text);cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.filter:hover{border-color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.count{margin-left:auto;font-size:.9375rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.course{margin-top:clamp(2.5rem,5vw,4.25rem)}
+.course.is-in{animation:course-in .45s var(--ease)}
+@keyframes course-in{from{opacity:0;transform:translateY(10px)}}
+.course__title{padding-bottom:1rem;font:italic 400 clamp(1.5rem,1.2rem + 1vw,2.1rem)/1.1 var(--display);color:var(--signal)}
+.dishes{border-top:1px solid var(--line)}
+.dish{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) auto;gap:.75rem 2rem;align-items:center;
+  padding:1.6rem clamp(.25rem,1.4vw,1.25rem);border-bottom:1px solid var(--line);transition:color .3s var(--ease)}
+.dish::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--highlight);transform:scaleY(0);transform-origin:50% 100%;transition:transform .4s var(--ease)}
+.dish__name{font:500 clamp(1.65rem,1.2rem + 1.6vw,2.5rem)/1.03 var(--display);letter-spacing:-.016em}
+.dish__desc{max-width:38rem;font-size:1.0625rem;line-height:1.5;color:var(--muted);transition:color .3s var(--ease)}
+@media (hover:hover){
+  .dish:hover{color:var(--on-highlight)}
+  .dish:hover::before{transform:scaleY(1)}
+  .dish:hover .dish__desc{color:var(--on-highlight)}
+  .dish:hover .btn{--b:var(--on-highlight);--f:var(--on-highlight)}
+  .dish:hover .btn:hover{--g:var(--on-highlight);--f:var(--highlight)}
+}
+@media (max-width:859px){
+  .dish{grid-template-columns:minmax(0,1fr);justify-items:start;padding-block:1.4rem}
+  .count{margin-left:0;width:100%}
+}
+
+/* ---------- team: place cards ---------- */
+.team{padding-bottom:0}
+.tabletop{margin-top:clamp(2.5rem,6vw,5rem);padding-bottom:clamp(2.5rem,6vw,5rem);background:linear-gradient(to bottom,transparent 0 56%,var(--surface) 56% 100%)}
+.table{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,3rem);align-items:stretch}
+.place{perspective:900px}
+.place__card{position:relative;display:grid;align-content:center;gap:.7rem;height:100%;min-height:15rem;padding:clamp(1.75rem,3vw,3rem) 1.25rem;
+  background:var(--paper);color:var(--on-paper);text-align:center;box-shadow:0 34px 44px -30px rgba(var(--shade),.6);
+  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s var(--ease)}
+.place:hover .place__card{transition-duration:.12s}
+.place__card::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:1rem;background:var(--paper);opacity:.55;clip-path:polygon(2.5% 0,97.5% 0,100% 100%,0 100%)}
+.place__name{font:italic 400 clamp(1.75rem,1.2rem + 1.8vw,2.7rem)/1.05 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.place__role{font-size:1rem;line-height:1.35;color:var(--on-paper-muted)}
+@media (max-width:759px){
+  .tabletop{background:var(--surface);padding-top:2.75rem}
+  .table{grid-template-columns:minmax(0,1fr);gap:1.75rem}
+  .place__card{min-height:10.5rem}
+}
+
+/* ---------- stories, blog, news ---------- */
+.story{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem;align-items:end;margin-top:clamp(1.75rem,4vw,3rem);
+  padding:clamp(1.5rem,4vw,3.25rem);border:1.5px solid var(--ink);text-decoration:none;transition:color .3s var(--ease)}
+.story::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--highlight);transform:scaleY(0);transform-origin:50% 100%;transition:transform .45s var(--ease)}
+.story__title{font:500 clamp(2rem,1.2rem + 3.2vw,4.25rem)/1 var(--display);letter-spacing:-.02em;text-wrap:balance}
+@media (hover:hover){
+  .story:hover{color:var(--on-highlight);border-color:var(--on-highlight)}
+  .story:hover::before{transform:scaleY(1)}
+  .story:hover .btn{--b:var(--on-highlight);--g:var(--on-highlight);--f:var(--highlight)}
+}
+.journal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2.5rem,6vw,6rem);margin-top:clamp(2.5rem,5vw,4.5rem)}
+.archive__note{margin-top:1.25rem;color:var(--muted)}
+.archive__block{margin-top:clamp(2.5rem,5vw,4rem)}
+.archive__sub{font:italic 400 clamp(1.5rem,1.2rem + 1vw,2.1rem)/1.1 var(--display);color:var(--signal)}
+.posts{margin-top:clamp(1.25rem,3vw,2.25rem)}
+.post{display:grid;gap:.55rem;justify-items:start;padding-block:1.6rem;border-top:1px solid var(--line)}
+.post__date{font-size:.9375rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.post__title{font:500 clamp(1.5rem,1.2rem + 1vw,2.05rem)/1.08 var(--display);letter-spacing:-.012em;text-wrap:balance}
+.post__title a{text-decoration:none}
+.post__title a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.16em;text-decoration-color:var(--signal)}
+.post__desc{max-width:32rem;font-size:1.0625rem;line-height:1.5;color:var(--muted)}
+@media (max-width:759px){
+  .story{grid-template-columns:minmax(0,1fr);justify-items:start}
+  .journal{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ---------- contact ---------- */
+.contact{background:var(--bg-deep)}
+.contact__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(2rem,4vw,3.5rem) 1.5rem;align-items:start}
+.contact__head{grid-column:1/-1;display:grid;gap:1.25rem}
+.contact__inbox{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 1.1rem}
+.card{grid-column:1/span 7;padding:clamp(1.25rem,3.2vw,2.75rem);background:var(--paper);color:var(--on-paper);box-shadow:0 44px 80px -50px rgba(var(--shade),.75)}
+.card :focus-visible{outline-color:var(--paper-signal)}
+.card .btn{--b:var(--on-paper);--f:var(--on-paper)}
+.card .btn:hover{--g:var(--on-paper);--f:var(--paper)}
+.card .btn--cta{--g:var(--on-paper);--f:var(--paper)}
+.card .btn--cta:hover{--b:var(--on-paper);--g:var(--highlight);--f:var(--on-highlight)}
+.fields{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.4rem 1.5rem}
+.field{grid-column:span 6;display:grid;gap:.3rem;min-width:0}
+.field--third{grid-column:span 2}
+.field label{font-weight:500;font-size:1rem}
+.field input,.field select,.field textarea{width:100%;padding:.55rem 0;border:0;border-bottom:1.5px solid var(--on-paper);border-radius:0;background:transparent;color:var(--on-paper);font-size:1.0625rem;line-height:1.4}
+.field textarea{min-height:7.5rem;resize:vertical}
+.field select{-webkit-appearance:none;appearance:none;padding-right:1.75rem;cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%233A0A1B' stroke-width='1.6'%3E%3Cpath d='M1 1.5l6 6 6-6'/%3E%3C/svg%3E") no-repeat right .2rem center}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:none;border-bottom-color:var(--paper-signal);box-shadow:0 1.5px 0 var(--paper-signal)}
+.field [aria-invalid="true"]{border-bottom-color:var(--paper-signal)}
+.field.is-flash select{animation:flash 1.1s var(--ease)}
+@keyframes flash{0%,60%{background-color:var(--highlight)}100%{background-color:transparent}}
+.err{min-height:1.2em;font-size:.875rem;line-height:1.3;color:var(--paper-signal)}
+.form__foot{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:1.6rem}
+.form__foot p{flex:1 1 14rem;font-size:.9375rem;line-height:1.4;color:var(--on-paper-muted)}
+.ready{display:grid;gap:1.1rem;justify-items:start}
+.ready:focus{outline:none}
+.ready__title{font:500 clamp(1.75rem,1.3rem + 1.6vw,2.5rem)/1.05 var(--display);letter-spacing:-.015em}
+.ready__note{font-size:1rem;line-height:1.5;color:var(--on-paper-muted)}
+.ready__text{width:100%;max-height:16rem;overflow:auto;padding:1rem 1.1rem;border:1px dashed var(--on-paper-muted);background:transparent;font:400 1rem/1.5 var(--text);white-space:pre-wrap;overflow-wrap:anywhere}
+.ready__row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem}
+.addr{-webkit-user-select:all;user-select:all;font-weight:500}
+.details{grid-column:9/-1;display:grid;gap:2rem}
+.details h3{font:italic 400 1.6rem/1.1 var(--display)}
+.details section{display:grid;gap:.45rem;justify-items:start}
+.linklist{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem}
+@media (max-width:959px){
+  .card,.details{grid-column:1/-1}
+}
+@media (max-width:619px){
+  .field--third{grid-column:span 6}
+}
+
+/* ---------- footer ---------- */
+.foot{overflow:hidden;padding-block:clamp(3rem,6vw,5rem) clamp(1.25rem,2.5vw,2.5rem);background:var(--bg-deep);border-top:1px solid var(--line)}
+.foot__rows{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2.5rem;font-size:1rem}
+.foot__mark{margin-top:clamp(2rem,5vw,4rem);font:500 clamp(3.1rem,14.2vw,14.6rem)/.92 var(--display);letter-spacing:-.035em;white-space:nowrap;-webkit-user-select:none;user-select:none}
+.foot__mark i{font-weight:400}
+
+/* ---------- dialogs ---------- */
+dialog{border:0;padding:0;max-width:none;max-height:none;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(var(--shade),.6);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+html:has(dialog[open]){overflow:hidden}
+.sheet__head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.menu{position:fixed;inset:0;width:100%;height:100%;margin:0;overflow:auto}
+.menu[open]{animation:menu-in .35s var(--ease)}
+@keyframes menu-in{from{opacity:0;transform:translateY(-12px)}}
+.menu__in{display:grid;gap:2rem;align-content:start;min-height:100%;
+  padding:calc(.75rem + env(safe-area-inset-top,0px)) max(16px, env(safe-area-inset-right, 0px)) calc(6rem + env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left, 0px))}
+.menu__nav{display:grid;gap:.1rem}
+.menu__nav a{padding:.2rem 0;font:500 clamp(2.4rem,11vw,3.6rem)/1.08 var(--display);letter-spacing:-.02em;text-decoration:none}
+.menu__foot{display:grid;gap:1.25rem;justify-items:start}
+
+/* Optical sizes. The hairline display cut is kept for the masthead only; smaller sizes get
+   sturdier cuts so the N in DiNoia never thins out. Kept last: the font shorthand resets this. */
+.masthead__name,.foot__mark,.chapter__no{font-variation-settings:"opsz" 60}
+.masthead__of,.h2,.marquee__track span{font-variation-settings:"opsz" 40}
+.h3,.hero h1,.dish__name,.post__title,.story__title,.ready__title,.menu__nav a,.place__name,.chapter__name{font-variation-settings:"opsz" 22}
+.tag,.brand,.readout__name,.course__title,.details h3,.phone__screen,.chapter__line,.archive__sub{font-variation-settings:"opsz" 14}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .marquee__track{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="site" lang="en">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="#home">House of DiNoia</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#house">The House</a>
+      <a href="#chapters">Chapters</a>
+      <a href="#hospitality">Hospitality</a>
+      <a href="#team">Team</a>
+      <a href="#archive">Archive</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top__tools">
+      <button class="mode" id="mode" type="button" role="switch" aria-checked="false" aria-label="Wine colors, the dark look"><span>Linen</span><span>Wine</span></button>
+      <a class="btn btn--cta top__cta" href="#contact" data-magnet>Send a message</a>
+      <button class="btn menu-btn" id="menu-open" type="button" aria-haspopup="dialog">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ====== Home ====== -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero__grid">
+      <p class="masthead" aria-hidden="true"><span class="masthead__of">House of</span><span class="masthead__name">DiNoia</span></p>
+      <p class="masthead masthead--ghost" aria-hidden="true"><span class="masthead__of">House of</span><span class="masthead__name">DiNoia</span></p>
+
+      <div class="hero__globe">
+        <canvas id="globe" role="img" aria-label="A globe showing the four House of DiNoia markets: New York, Miami, Europe and India, linked to New York."></canvas>
+        <div class="readout">
+          <p class="readout__name" id="place-name">New York</p>
+          <p class="readout__note"><span id="place-note">Home base since 1984</span><br><span id="place-time"></span></p>
+        </div>
+        <div class="places" role="group" aria-label="The four markets">
+          <button class="chip" type="button" data-place="nyc" aria-pressed="true">New York</button>
+          <button class="chip" type="button" data-place="mia" aria-pressed="false">Miami</button>
+          <button class="chip" type="button" data-place="eur" aria-pressed="false">Europe</button>
+          <button class="chip" type="button" data-place="ind" aria-pressed="false">India</button>
+        </div>
+      </div>
+
+      <div class="hero__copy">
+        <h1>We connect you to the world of hospitality.</h1>
+        <p class="lede">Sales and business development for restaurants and hotels, from New York since 1984.</p>
+        <div class="hero__cta">
+          <a class="btn btn--cta btn--lg" href="#contact" data-magnet>Send a message</a>
+          <a class="link" href="#house">See the House today</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== The House Today ====== -->
+<section class="band band--tail" id="house">
+  <div class="wrap">
+    <div class="chapter-open">
+      <p class="chapter__no" aria-hidden="true">1</p>
+      <h2 class="h2">The House Today</h2>
+    </div>
+
+    <div class="since">
+      <p class="since__year" aria-hidden="true">1985</p>
+      <div class="since__story">
+        <h3 class="h3">Forty years of introductions, now one house.</h3>
+        <p class="copy">Pascal arrived in New York in 1984 and founded Dial and Dine in 1985, the first restaurant reservation service of its kind — built on one observation: in this city, going out is a necessity, and somebody has to connect the people who serve with the people who arrive.</p>
+        <p class="copy">House of DiNoia is that same instinct, grown up. We connect the stakeholders of hospitality — hotels, laundries, manufacturers, fragrance, technology — who have worked side by side for decades without ever sitting at the same table. Intelligent Partnerships, where every side gets the best deal because every side was introduced properly.</p>
+        <p class="copy">What follows are the chapters the house runs today.</p>
+      </div>
+      <div class="since__phone">
+        <div class="phone" id="phone" role="group" aria-label="Dial and Dine keypad">
+          <output class="phone__screen" id="dial-out" data-state="idle">Dial 1985</output>
+          <div class="phone__keys">
+            <button class="key" type="button" data-k="1"><b>1</b><i>&nbsp;</i></button>
+            <button class="key" type="button" data-k="2"><b>2</b><i>ABC</i></button>
+            <button class="key" type="button" data-k="3"><b>3</b><i>DEF</i></button>
+            <button class="key" type="button" data-k="4"><b>4</b><i>GHI</i></button>
+            <button class="key" type="button" data-k="5"><b>5</b><i>JKL</i></button>
+            <button class="key" type="button" data-k="6"><b>6</b><i>MNO</i></button>
+            <button class="key" type="button" data-k="7"><b>7</b><i>PRS</i></button>
+            <button class="key" type="button" data-k="8"><b>8</b><i>TUV</i></button>
+            <button class="key" type="button" data-k="9"><b>9</b><i>WXY</i></button>
+            <button class="key" type="button" data-k="*" aria-label="Star"><b>*</b><i>&nbsp;</i></button>
+            <button class="key" type="button" data-k="0"><b>0</b><i>OPER</i></button>
+            <button class="key" type="button" data-k="#" aria-label="Pound"><b>#</b><i>&nbsp;</i></button>
+          </div>
+          <div class="phone__foot">
+            <button class="textbtn" id="tone-toggle" type="button" aria-pressed="true">Tones on</button>
+            <button class="textbtn" id="dial-clear" type="button">Clear</button>
+          </div>
+        </div>
+        <p class="phone__note" id="dial-idle">A small tribute to Dial and Dine. Dial the year it was founded.</p>
+        <p class="phone__note" id="dial-note" hidden><strong>1985.</strong> The year Pascal founded Dial and Dine, the first restaurant reservation service of its kind. <a class="link" href="#contact">Now send us a message</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Chapters 2 to 6 ====== -->
+<section class="band band--head" id="chapters">
+  <div class="wrap">
+    <h2 class="visually-hidden">The chapters the House runs today</h2>
+    <ol class="chapters" start="2">
+      <li class="chapter" id="aurevoir">
+        <p class="chapter__no" aria-hidden="true">2</p>
+        <div class="chapter__head">
+          <h3 class="chapter__name">Aurevoir</h3>
+          <p class="chapter__line">The room reset. Neutralize, don’t mask.</p>
+        </div>
+        <div class="chapter__body">
+          <p>Every hotel knows the room that comes back wrong — smoke in the curtains, last night still in the air. Aurevoir is our answer: a fine-mist room reset that neutralizes smoke and stale-room odors at the source instead of covering them with perfume, leaving the room fresh with a clean White Tea finish.</p>
+          <p>Developed for housekeeping teams who turn rooms fast and guests who notice everything. The next guest should never know who was there before.</p>
+          <button class="btn" type="button" data-service="Aurevoir">Ask about Aurevoir</button>
+        </div>
+      </li>
+      <li class="chapter" id="cosmetex">
+        <p class="chapter__no" aria-hidden="true">3</p>
+        <div class="chapter__head">
+          <h3 class="chapter__name">CosmeTex</h3>
+          <p class="chapter__line">The aroma towel collection.</p>
+        </div>
+        <div class="chapter__body">
+          <p>A towel is the most intimate textile in a hotel — and the most forgettable. CosmeTex changes that: terry woven for hotels and spas, carrying microencapsulated fragrance that releases gently with use, so the scent arrives exactly when the guest does.</p>
+          <p>Sleep, awake, restore — scent programs built for the rituals of the stay, from the spa robe to the turndown towel. Cosmetically enhanced textiles, made for properties that want to be remembered by more than their lobby.</p>
+          <button class="btn" type="button" data-service="CosmeTex">Ask about CosmeTex</button>
+        </div>
+      </li>
+      <li class="chapter" id="clubmind">
+        <p class="chapter__no" aria-hidden="true">4</p>
+        <div class="chapter__head">
+          <h3 class="chapter__name">Clubmind</h3>
+          <p class="chapter__line">Give Your Mind a Vacation.</p>
+        </div>
+        <div class="chapter__body">
+          <p>Wellness in hotels has always been an extra — a spa menu, an add-on, a charge on the folio. Clubmind turns it inside out: short, guided mind-vacation sessions inside the room, included in the stay the guest already paid for.</p>
+          <p>The hotel licenses the platform; the guest simply rests. A calmer guest, a room that gives something back, and a reason to return that no thread count can copy.</p>
+          <button class="btn" type="button" data-service="Clubmind">Ask about Clubmind</button>
+        </div>
+      </li>
+      <li class="chapter" id="homehotelcollection">
+        <p class="chapter__no" aria-hidden="true">5</p>
+        <div class="chapter__head">
+          <h3 class="chapter__name">Home<wbr>Hotel<wbr>Collection</h3>
+          <p class="chapter__line">The hotel bed, at home.</p>
+        </div>
+        <div class="chapter__body">
+          <p>Guests fall in love with the bed and then go home to ordinary sheets. HomeHotelCollection closes that gap: five-star hotel-grade linen — the same standard we supply to properties — offered direct to the guest, so the best night of the trip becomes every night.</p>
+          <p>It is the take-home door of the house: what the hotel introduces, the home keeps.</p>
+          <button class="btn" type="button" data-service="HomeHotelCollection">Ask about HomeHotelCollection</button>
+        </div>
+      </li>
+      <li class="chapter" id="laundry-supply">
+        <p class="chapter__no" aria-hidden="true">6</p>
+        <div class="chapter__head">
+          <h3 class="chapter__name">Industrial Laundry Supply</h3>
+          <p class="chapter__line">Textiles for the laundries that serve the industry.</p>
+        </div>
+        <div class="chapter__body">
+          <p>Behind every crisp sheet and folded towel stands an industrial laundry — and behind the laundry, a supply chain that has to be exact. Through our textile arm we supply industrial commercial laundries across the United States: washcloths, terry products, and an RFID-ready textile replacement program that tracks every piece through its life.</p>
+          <p>Factory-direct programs, full-container supply, and specifications written with the people who wash, not just the people who buy.</p>
+          <button class="btn" type="button" data-service="Industrial Laundry Supply">Ask about laundry supply</button>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ====== Highlights ====== -->
+<section class="band" id="highlights">
+  <div class="wrap">
+    <h2 class="h2">Highlights</h2>
+    <ul class="rail">
+      <li><div class="hang" style="--t:-2.2deg"><span class="hang__string"></span><p class="tag">Gourmet food supply</p></div></li>
+      <li><div class="hang" style="--t:1.4deg"><span class="hang__string"></span><p class="tag">New York, Miami, Europe and India presence</p></div></li>
+      <li><div class="hang" style="--t:-1deg"><span class="hang__string"></span><p class="tag">Hotels and F&amp;B laundry brokerage</p></div></li>
+      <li><div class="hang" style="--t:1.8deg"><span class="hang__string"></span><p class="tag">Hospitality staffing in New York</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ====== Hospitality Expertise ====== -->
+<section class="band" id="expertise">
+  <div class="wrap">
+    <h2 class="h2">Hospitality Expertise</h2>
+
+    <div class="duo">
+      <h3 class="h3">Best hospitality management in New York</h3>
+      <p class="copy">At House of DiNoia Inc, we aim to deliver the best hospitality and sales consulting services. We operate with a network of services and business development opportunities across the supply chain of the restaurant and hotel industry in the USA. We provide several services for procuring amenities, staffing, catering, and more. Let us help your business today!</p>
+    </div>
+  </div>
+
+  <div class="joy">
+    <h3 class="visually-hidden">Service is Joy</h3>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Service is joy</span><span>Service is joy</span><span>Service is joy</span><span>Service is joy</span>
+        <span>Service is joy</span><span>Service is joy</span><span>Service is joy</span><span>Service is joy</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="duo">
+        <div class="joy__copy">
+          <p class="copy">Our mission is to continue servicing the hospitality industry in the USA and around the globe by bridging the gap between all the hospitality industry suppliers through the creation of Intelligent Partnerships, where both businesses get the best deals. Get in touch with us today to know more about what we can do for you.</p>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Hospitality (services) ====== -->
+<section class="band" id="hospitality">
+  <div class="wrap">
+    <h2 class="h2">Restaurants &amp; Hotels Services</h2>
+    <div class="services__head">
+      <div class="filters" role="group" aria-label="Filter services">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All services</button>
+        <button class="filter" type="button" data-filter="expertise" aria-pressed="false">Hospitality Expertise</button>
+        <button class="filter" type="button" data-filter="procurement" aria-pressed="false">Procurement</button>
+        <button class="filter" type="button" data-filter="international" aria-pressed="false">International Hospitality Consultancy</button>
+      </div>
+      <p class="count" id="svc-count" aria-live="polite">All 8 services</p>
+    </div>
+
+    <div class="course" data-cat="expertise">
+      <h3 class="course__title">Hospitality Expertise</h3>
+      <ul class="dishes">
+        <li class="dish">
+          <h4 class="dish__name">New York Specialist</h4>
+          <p class="dish__desc">New York itself ranks as the 10th largest economy in the world. This is the place where opportunities are ready for you to take them. Get in touch with us and make your dreams a reality.</p>
+          <button class="btn dish__go" type="button" data-service="New York Specialist">Get in touch</button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="course" data-cat="procurement">
+      <h3 class="course__title">Procurement</h3>
+      <ul class="dishes">
+        <li class="dish">
+          <h4 class="dish__name">Foods &amp; Beverages</h4>
+          <p class="dish__desc">When you are looking for the best procurement services for food and beverages, you know that House of DiNoia Inc can take away all the burden and provide you only with the right solutions.</p>
+          <button class="btn dish__go" type="button" data-service="Foods &amp; Beverages">Get in touch</button>
+        </li>
+        <li class="dish">
+          <h4 class="dish__name">Catering</h4>
+          <p class="dish__desc">Catering has never been as easy! We know the right places. Whether you want to prepare for a small warm reunion or a great and lavish party, we are the right choice for your event.</p>
+          <button class="btn dish__go" type="button" data-service="Catering">Get in touch</button>
+        </li>
+        <li class="dish">
+          <h4 class="dish__name">Linen &amp; Laundry</h4>
+          <p class="dish__desc">Linen and laundry are essential parts of any business that works with hospitality. As experts in the industry, we know who to contact and how to get you the best deal that will benefit you and your business.</p>
+          <button class="btn dish__go" type="button" data-service="Linen &amp; Laundry">Get in touch</button>
+        </li>
+        <li class="dish">
+          <h4 class="dish__name">Amenities Procurement</h4>
+          <p class="dish__desc">Need to procure amenities for your business? We know the right people to help you out with that! Let us help you make just the right decisions and increase the quality of your services.</p>
+          <button class="btn dish__go" type="button" data-service="Amenities Procurement">Get in touch</button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="course" data-cat="international">
+      <h3 class="course__title">International Hospitality Consultancy</h3>
+      <ul class="dishes">
+        <li class="dish">
+          <h4 class="dish__name">Import/Export</h4>
+          <p class="dish__desc">The logistics, paperwork and other constraints involved in importing and exporting, whether nationally or internationally, are always a tough topic. We are here to simplify it for you and get you the right people to make it work.</p>
+          <button class="btn dish__go" type="button" data-service="Import/Export">Get in touch</button>
+        </li>
+        <li class="dish">
+          <h4 class="dish__name">International Consulting</h4>
+          <p class="dish__desc">Need an expert in hospitality to give you international consulting? Well, you are at the right place! We know our way around the industry and we’ll give you the answers that you need. All you have to do is reach out to us today!</p>
+          <button class="btn dish__go" type="button" data-service="International Consulting">Get in touch</button>
+        </li>
+        <li class="dish">
+          <h4 class="dish__name">All Access USA</h4>
+          <p class="dish__desc">When Pascal came to the USA in 1984, he followed his “American Dream” and learned that creating Intelligent Partnerships was the perfect way to achieve it. Let us help you find the right contacts, in the right places in the USA.</p>
+          <button class="btn dish__go" type="button" data-service="All Access USA">Get in touch</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ====== Team ====== -->
+<section class="band team" id="team">
+  <div class="wrap">
+    <h2 class="h2">Meet the Team</h2>
+  </div>
+  <div class="tabletop">
+    <div class="wrap">
+      <ul class="table">
+        <li class="place"><div class="place__card"><p class="place__name">Pascal DiNoia</p><p class="place__role">Founder</p></div></li>
+        <li class="place"><div class="place__card"><p class="place__name">Giovanni Michele DiNoia</p><p class="place__role">European Sales Director, Managing Partner</p></div></li>
+        <li class="place"><div class="place__card"><p class="place__name">Jordan DiNoia</p><p class="place__role">Team Member</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ====== From the archive ====== -->
+<section class="band" id="archive">
+  <div class="wrap">
+    <h2 class="h2">From the archive</h2>
+    <p class="copy archive__note">Stories and posts from the House’s earlier site. The posts date from 2022.</p>
+  </div>
+  <section class="wrap archive__block" id="stories">
+    <h3 class="archive__sub">Stories</h3>
+    <a class="story" href="https://house-of-dinoia-inc.ueniweb.com/stories/previous-performances-of-pascal-dinoia" target="_blank" rel="noopener">
+      <span class="story__title">Previous Performances of Pascal DiNoia</span>
+      <span class="btn">View</span>
+    </a>
+  </section>
+
+  <div class="wrap journal">
+    <section id="blog">
+      <h3 class="archive__sub">Blog</h3>
+      <ul class="posts">
+        <li class="post">
+          <p class="post__date">Dec 1, 2022</p>
+          <h4 class="post__title"><a href="https://house-of-dinoia-inc.ueniweb.com/blog/5-reasons-to-eat-out-in-good-restaurants" target="_blank" rel="noopener">5 Reasons to Eat Out In Good Restaurants</a></h4>
+          <p class="post__desc">Five reasons a good restaurant is worth leaving home for.</p>
+          <a class="link" href="https://house-of-dinoia-inc.ueniweb.com/blog/5-reasons-to-eat-out-in-good-restaurants" target="_blank" rel="noopener" aria-label="Continue reading: 5 Reasons to Eat Out In Good Restaurants">Continue reading</a>
+        </li>
+        <li class="post">
+          <p class="post__date">Nov 30, 2022</p>
+          <h4 class="post__title"><a href="https://house-of-dinoia-inc.ueniweb.com/blog/the-one-blog-you-didnt-know-you-needed-and-heres-why-you-actually-do" target="_blank" rel="noopener">The One Blog You Didn’t Know You Needed… and Here’s Why You Actually Do!</a></h4>
+          <p class="post__desc">A welcome to the House of DiNoia blog, and what to expect from it.</p>
+          <a class="link" href="https://house-of-dinoia-inc.ueniweb.com/blog/the-one-blog-you-didnt-know-you-needed-and-heres-why-you-actually-do" target="_blank" rel="noopener" aria-label="Continue reading: The One Blog You Didn’t Know You Needed">Continue reading</a>
+        </li>
+      </ul>
+    </section>
+    <section id="news">
+      <h3 class="archive__sub">News</h3>
+      <ul class="posts">
+        <li class="post">
+          <p class="post__date">Nov 30, 2022</p>
+          <h4 class="post__title"><a href="https://house-of-dinoia-inc.ueniweb.com/news/the-world-cup-from-a-hospitality-perspective" target="_blank" rel="noopener">The World Cup: From a Hospitality Perspective</a></h4>
+          <p class="post__desc">What one of the world’s most anticipated sporting events means for hospitality.</p>
+          <a class="link" href="https://house-of-dinoia-inc.ueniweb.com/news/the-world-cup-from-a-hospitality-perspective" target="_blank" rel="noopener" aria-label="Continue reading: The World Cup, From a Hospitality Perspective">Continue reading</a>
+        </li>
+        <li class="post">
+          <p class="post__date">Nov 29, 2022</p>
+          <h4 class="post__title"><a href="https://house-of-dinoia-inc.ueniweb.com/news/farm-food-groups-pressuring-congress-to-stop-rail-strike" target="_blank" rel="noopener">Farm, food groups pressuring Congress to stop rail strike</a></h4>
+          <p class="post__desc">Farm and food groups warn Congress that a rail strike could disrupt up to 6,300 carloads of food and farm products a day.</p>
+          <a class="link" href="https://house-of-dinoia-inc.ueniweb.com/news/farm-food-groups-pressuring-congress-to-stop-rail-strike" target="_blank" rel="noopener" aria-label="Continue reading: Farm, food groups pressuring Congress to stop rail strike">Continue reading</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</section>
+
+<!-- ====== Contact ====== -->
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div class="contact__grid">
+      <div class="contact__head">
+        <h2 class="h2">Send a Message</h2>
+        <p class="copy">Send us a message if you have any questions or comments, and we’ll get back in touch with you!</p>
+        <p class="contact__inbox">The house inbox is <span class="addr" id="head-addr">info@houseofdinoia.com</span> <button class="textbtn" type="button" data-copy="#head-addr">Copy address</button></p>
+      </div>
+
+      <div class="card">
+        <form id="msg" novalidate>
+          <div class="fields">
+            <div class="field">
+              <label for="f-request">Tell us about your request</label>
+              <textarea id="f-request" name="request" rows="4" required aria-describedby="e-request"></textarea>
+              <p class="err" id="e-request" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-service">What is it about?</label>
+              <select id="f-service" name="service">
+                <option value="General question">A general question</option>
+                <optgroup label="The House today">
+                  <option>Aurevoir</option>
+                  <option>CosmeTex</option>
+                  <option>Clubmind</option>
+                  <option>HomeHotelCollection</option>
+                  <option>Industrial Laundry Supply</option>
+                </optgroup>
+                <optgroup label="Hospitality Expertise">
+                  <option>New York Specialist</option>
+                </optgroup>
+                <optgroup label="Procurement">
+                  <option>Foods &amp; Beverages</option>
+                  <option>Catering</option>
+                  <option>Linen &amp; Laundry</option>
+                  <option>Amenities Procurement</option>
+                </optgroup>
+                <optgroup label="International Hospitality Consultancy">
+                  <option>Import/Export</option>
+                  <option>International Consulting</option>
+                  <option>All Access USA</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="field field--third">
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+              <p class="err" id="e-name" role="alert"></p>
+            </div>
+            <div class="field field--third">
+              <label for="f-email">Your email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+              <p class="err" id="e-email" role="alert"></p>
+            </div>
+            <div class="field field--third">
+              <label for="f-phone">Your phone number</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+              <p class="err"></p>
+            </div>
+          </div>
+          <div class="form__foot">
+            <button class="btn btn--cta btn--lg" type="submit">Continue in email app</button>
+            <p>This opens your email app with your message filled in, ready to send. A phone number is optional.</p>
+          </div>
+        </form>
+
+        <div class="ready" id="msg-ready" tabindex="-1" hidden>
+          <h3 class="ready__title">Your message is ready to send.</h3>
+          <p class="ready__note">Your email app should have opened with this message, addressed to House of DiNoia. It is sent once you press send there. If nothing opened, copy the message and send it to the address below.</p>
+          <p class="ready__text" id="msg-text"></p>
+          <div class="ready__row">
+            <button class="btn btn--cta" type="button" data-copy="#msg-text">Copy message</button>
+            <a class="btn" id="msg-mail" href="mailto:info@houseofdinoia.com">Open in email app</a>
+            <button class="textbtn" id="msg-edit" type="button">Edit message</button>
+          </div>
+          <p class="ready__note">Send to <span class="addr" id="msg-addr">info@houseofdinoia.com</span> <button class="textbtn" type="button" data-copy="#msg-addr">Copy address</button></p>
+        </div>
+      </div>
+
+      <aside class="details" aria-label="Contact details">
+        <section>
+          <h3>Contact Us</h3>
+          <a class="link" href="https://maps.google.com/?q=New%20York%2C%20%0ANew%20York" target="_blank" rel="noopener">New York, New York</a>
+          <p><span class="addr" id="mail-addr">info@houseofdinoia.com</span></p>
+          <p class="linklist"><button class="textbtn" type="button" data-copy="#mail-addr">Copy address</button><a class="link" href="mailto:info@houseofdinoia.com">Open in email app</a></p>
+        </section>
+        <section>
+          <h3>Areas Covered</h3>
+          <p>New York</p>
+        </section>
+        <section>
+          <h3>Follow Us</h3>
+          <p class="linklist">
+            <a class="link" href="https://www.instagram.com/pascaldinoia" target="_blank" rel="noopener">Instagram</a>
+            <a class="link" href="https://www.facebook.com/100054524257453" target="_blank" rel="noopener">Facebook</a>
+            <a class="link" href="https://x.com/pascalpicks" target="_blank" rel="noopener">X</a>
+            <a class="link" href="https://www.linkedin.com/in/PascalDiNoia" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
+        </section>
+        <section>
+          <h3>Share</h3>
+          <p class="linklist">
+            <a class="link" href="mailto:?body=https%3A//www.houseofdinoia.com&amp;subject=House%20of%20DiNoia%20Inc">Email</a>
+            <a class="link" href="https://www.facebook.com/share.php?u=https%3A//www.houseofdinoia.com&amp;title=House%20of%20DiNoia%20Inc" target="_blank" rel="noopener">Facebook</a>
+            <a class="link" href="https://twitter.com/intent/tweet?text=House%20of%20DiNoia%20Inc&amp;url=https%3A//www.houseofdinoia.com" target="_blank" rel="noopener">X</a>
+          </p>
+        </section>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__rows">
+      <p>© <span data-year>2026</span> House of DiNoia Inc, New York</p>
+      <p class="linklist">
+        <a class="link" href="https://house-of-dinoia-inc.ueniweb.com/merchant-policies" target="_blank" rel="noopener">Merchant Policies</a>
+        <a class="link" href="https://house-of-dinoia-inc.ueniweb.com/legal-notice" target="_blank" rel="noopener">Legal Notice</a>
+        <a class="link" href="#home">Back to top</a>
+      </p>
+    </div>
+    <p class="foot__mark" aria-hidden="true"><i>House of</i> DiNoia</p>
+  </div>
+</footer>
+
+<dialog class="menu" id="menu" aria-label="Menu">
+  <div class="menu__in">
+    <div class="sheet__head">
+      <span class="brand">House of DiNoia</span>
+      <button class="btn" type="button" data-close>Close</button>
+    </div>
+    <nav class="menu__nav" aria-label="Menu">
+      <a href="#home">Home</a>
+      <a href="#house">The House</a>
+      <a href="#chapters">Chapters</a>
+      <a href="#hospitality">Hospitality</a>
+      <a href="#team">Team</a>
+      <a href="#archive">Archive</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--cta btn--lg" href="#contact">Send a message</a>
+      <p class="linklist">Share
+        <a class="link" href="mailto:?body=https%3A//www.houseofdinoia.com&amp;subject=House%20of%20DiNoia%20Inc">Email</a>
+        <a class="link" href="https://www.facebook.com/share.php?u=https%3A//www.houseofdinoia.com&amp;title=House%20of%20DiNoia%20Inc" target="_blank" rel="noopener">Facebook</a>
+        <a class="link" href="https://twitter.com/intent/tweet?text=House%20of%20DiNoia%20Inc&amp;url=https%3A//www.houseofdinoia.com" target="_blank" rel="noopener">X</a>
+      </p>
+    </div>
+  </div>
+</dialog>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const $ = (sel, scope = document) => scope.querySelector(sel);
+  const $$ = (sel, scope = document) => Array.from(scope.querySelectorAll(sel));
+  const root = document.documentElement;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const canHover = window.matchMedia('(hover: hover)');
+  const store = {
+    get(key) { try { return localStorage.getItem(key); } catch (err) { return null; } },
+    set(key, value) { try { localStorage.setItem(key, value); } catch (err) { /* storage is optional */ } },
+  };
+  // Each feature starts on its own, so one failure never takes the page down.
+  const feature = (name, start) => { try { start(); } catch (err) { console.warn('[house] ' + name + ' did not start', err); } };
+
+  const PLACES = [
+    { id: 'nyc', name: 'New York', lat: 40.7128, lon: -74.006, tz: 'America/New_York', note: 'Home base since 1984', hub: true, dx: 1, dy: -1 },
+    { id: 'mia', name: 'Miami', lat: 25.7617, lon: -80.1918, tz: 'America/New_York', note: 'Gateway to Latin America', dx: 1, dy: 1 },
+    { id: 'eur', name: 'Europe', lat: 48.0, lon: 7.5, tz: 'Europe/Paris', zone: 'Central European Time', note: 'Established supply chains', dx: 1, dy: -1 },
+    { id: 'ind', name: 'India', lat: 22.0, lon: 79.0, tz: 'Asia/Kolkata', note: 'Manufacturing scale', dx: 1, dy: -1 },
+  ];
+  const placeById = (id) => PLACES.find((p) => p.id === id);
+  let currentPlace = PLACES[0];
+  const choosePlace = (id, byUser) => document.dispatchEvent(new CustomEvent('house:place', { detail: { id, byUser } }));
+
+  /* ---- small facts that keep themselves current ---- */
+  feature('dates', () => {
+    const year = new Date().getFullYear();
+    $$('[data-year]').forEach((el) => { el.textContent = String(year); });
+  });
+
+  /* ---- Linen / Wine ---- */
+  feature('theme', () => {
+    const button = $('#mode');
+    const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : systemDark.matches);
+    const sync = () => {
+      button.setAttribute('aria-checked', String(isDark()));
+      document.dispatchEvent(new CustomEvent('house:theme'));
+    };
+    const saved = store.get('house-theme');
+    if (saved === 'dark' || saved === 'light') root.dataset.theme = saved;
+    sync();
+
+    button.addEventListener('click', () => {
+      const next = isDark() ? 'light' : 'dark';
+      const apply = () => { root.dataset.theme = next; store.set('house-theme', next); sync(); };
+      if (typeof document.startViewTransition !== 'function' || reduceMotion.matches) { apply(); return; }
+      const box = button.getBoundingClientRect();
+      const x = box.left + box.width / 2;
+      const y = box.top + box.height / 2;
+      const reach = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+      try {
+        const transition = document.startViewTransition(apply);
+        transition.ready.then(() => {
+          root.animate(
+            { clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + reach + 'px at ' + x + 'px ' + y + 'px)'] },
+            { duration: 700, easing: 'cubic-bezier(.3,.6,.2,1)', pseudoElement: '::view-transition-new(root)' }
+          );
+        }).catch(() => {});
+      } catch (err) { apply(); }
+    });
+    if (systemDark.addEventListener) systemDark.addEventListener('change', sync);
+    new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+  });
+
+  /* ---- header: hairline once scrolled, current section in the nav ---- */
+  feature('header', () => {
+    const top = $('.top');
+    const onScroll = () => top.classList.toggle('is-stuck', window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    const links = $$('.nav a');
+    const byId = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+    if (!('IntersectionObserver' in window)) return;
+    const watcher = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        links.forEach((a) => a.removeAttribute('aria-current'));
+        const link = byId.get(entry.target.id);
+        if (link) link.setAttribute('aria-current', 'true');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    byId.forEach((link, id) => { const el = document.getElementById(id); if (el) watcher.observe(el); });
+  });
+
+  /* ---- the menu ---- */
+  feature('dialogs', () => {
+    const menu = $('#menu');
+    const menuOpener = $('#menu-open');
+    const canModal = (dialog) => Boolean(dialog) && typeof dialog.showModal === 'function';
+    const closeOnClick = (dialog) => dialog.addEventListener('click', (event) => {
+      if (event.target === dialog || event.target.closest('[data-close]') || event.target.closest('a[href^="#"]')) dialog.close();
+    });
+    if (canModal(menu)) {
+      menuOpener.addEventListener('click', () => menu.showModal());
+      closeOnClick(menu);
+    } else {
+      menuOpener.hidden = true;
+    }
+  });
+
+  /* ---- the network: chips, readout, local time ---- */
+  feature('network', () => {
+    const chips = $$('.chip');
+    const nameEl = $('#place-name');
+    const noteEl = $('#place-note');
+    const timeEl = $('#place-time');
+    const clock = (place) => {
+      try { return new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit', timeZone: place.tz }).format(new Date()) + ' ' + (place.zone || 'local time'); }
+      catch (err) { return ''; }
+    };
+    const paint = () => {
+      nameEl.textContent = currentPlace.name;
+      noteEl.textContent = currentPlace.hub
+        ? currentPlace.note + ', ' + (new Date().getFullYear() - 1984) + ' years on'
+        : currentPlace.note;
+      timeEl.textContent = clock(currentPlace);
+      chips.forEach((chip) => chip.setAttribute('aria-pressed', String(chip.dataset.place === currentPlace.id)));
+    };
+    document.addEventListener('house:place', (event) => {
+      const place = placeById(event.detail.id);
+      if (!place) return;
+      currentPlace = place;
+      paint();
+    });
+    chips.forEach((chip) => chip.addEventListener('click', () => choosePlace(chip.dataset.place, true)));
+    paint();
+    window.setInterval(() => { timeEl.textContent = clock(currentPlace); }, 20000);
+  });
+
+  /* ---- the globe ---- */
+  feature('globe', () => {
+    const canvas = $('#globe');
+    if (!canvas || !canvas.getContext) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const RAD = Math.PI / 180;
+    const TAU = Math.PI * 2;
+    const toVec = (lat, lon) => {
+      const p = lat * RAD, l = lon * RAD, c = Math.cos(p);
+      return [c * Math.sin(l), Math.sin(p), c * Math.cos(l)];
+    };
+    const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+    const slerp = (a, b, t) => {
+      const angle = Math.acos(Math.max(-1, Math.min(1, dot(a, b))));
+      if (angle < 1e-6) return a.slice();
+      const s = Math.sin(angle), ka = Math.sin((1 - t) * angle) / s, kb = Math.sin(t * angle) / s;
+      return [a[0] * ka + b[0] * kb, a[1] * ka + b[1] * kb, a[2] * ka + b[2] * kb];
+    };
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+    const easeInOut = (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+
+    // Land mask: one bit per point of an even lat/lon grid (Natural Earth 110m), rebuilt here.
+    const LAND = '////3///8///H//9/z/wb/7/f/g/9P//P/B/wP///wf8/4D///8fAMgfwP///38AAIAA/P///z8AAIABgP/f//8HAADAAADAP///BwAAAAAAAIA///8BAAAAgAAAAMAAaBoAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAAAAAAAACOAQAAAAAAAAAAAAAAAAAAAACAAwAAAAAAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAAAAAAAAAAADAAQAAAAAAAAAAAAAAAMAAAAAAAADABwAAAAAAAAAAAAAAAAAMAAAAAAAA8AEAAAAAAAAAAAAAAIAAEAAAAAAAAOABAAAAAAAAAAAAAAAADAADAAAAAAAA+AEAAAAAAAAAAAAAAAAAAAQAAAAAAADgHwAAAAAAAAAAAAAAAKAAwAAAAAAAAAD8BwAAAAAAAAAAAAAAAPABAAAAAAAAAADwDwAAAAAAAAAAAAAAAMAfAAIAAAAAAAAA/gcAAAAAeAAAAAAAAD7QHwAAAAAAAAAAAPwfAAAAAOAHAAAAAADww/8BAAAAAAAAAADA/wMAAAAA/gAAAAAAAP7/fwAAAAAAAAAAAOD/AwAAAAD/AQAAAAAA/v//AAAAAAAAAAAAgP8PAAAAAPwPAAAAAADw//8HAAAAAAAAAAAA8P8BAAAAgP8DAAAAAAD8//8DAAAAAAAAAAAA8P8DAAAAAP8PDAAAAADw//8HAAAAAAAAAAAAgP9/AAAAAPj/4AAAAAAA//9/AAAAAAAAAAAAAOD/fwAAAAD+PzgAAAAAAP//H4AAAAAAAAAAAADg/38AAAAA/j9wAAAAAAD4/x8AAAAAAAAAAAAAwP//AQAAAPz/wQMAAAAAgP9/AAAAAAAAAAAAAAD+/z8AAADA/384AAAAAADwfwcAAAAAAAAAAAAA4P//DwAAAPD/PwwAAAAAAPCPAwAAAAAAAAAAAAD4//8HAAAA8P9/EAAAAAAAQA8DAAAAAAAAAAAAAPD//x8AAACA//8AAAAAAAAAeAQAAAAAAAAAAAAAwP///wAAAAD+/wcAAAAAAAAAIAAAAAAAAAAAAAAA/v//HwAAAOD/fwAAAAAAAEgAQAAAAAAAAAAAAADA////BwAAAPj/DwAAAAAAMADgCQgAAAAAAAAAAAD4////AQAAAP//AwAAAADAAgDwgQAAAAAAAAAAAAD+//9/AAAAwP//AAAAAAAQAAB8AAAAAAAAAAAAAAD///8PAAAA4P//AAAAAAAOQMAfAAAAAAAAAAAAAID//38AAAAA+P//AAAAAADHN0ADAAAAAAAAAAAAAID//z8AAAAA+P//AQAAAADDByQAAAAAAAAAAAAAAAD//w8AAAAA+P//AwAAAIDD7wQAAAAAAAAAAAAAAAD+/wcAAAAA+P//DwAAAMCCDwAAAAAAAAAAAAAAAAD+/wcAAAAA+P//DwAAAKABBwAAAAAAAAAAAAAAAAD//wEAAOCH////DwAAAMgABwAAAAAAAAAAAAAAAID/DwAAAPz/////BwCAABCAMAAAAAAAAAAAAAAAAPT/AQAAgP//////AQAoAAIADgAAAAAAAAAAAAAAYLAfAAAA8P////9/AAADQAhIAAAAAAAAAAAAAAAABhwAAACA/////z8GADgA5IAKAAAAAAAAAAAAAAA4AAAAAAD+/////wEA4ADQBxAAAAAAAAAAAAAAAPwAAAAAAPz/////HgDAAeAPEAAAAAAAAAAAAACAfgAAAAAA+P///39+AOAB8AcMAAAAAAAAAAAAAPgHAAAAAAD+////z38A/AD/AAEAAAAAAAAAAADAxwAMAAAA4P///3/+B+Af+BMAAAAAAAAAAAAAgB8GBgAAAID/////+T+A//gPAAAAAAAAAAAAAAAfAAMAAACA//////w/4P/9fwAAAAAAAAAAAADABwAAAAAAwP///5//D/z//38CAAAAAAAAAACA/AAAAAAAAPz////8E/D///8XAAAAAAAAAAAA/QEIAAAAAPj////+wf////8HAAAAAAAAAABA/wADAAAAAP7//98///////8AAAAAAAAAAAD8jwgAAAAAwP///3/+/////wMAAAAAAAAAAPz/DwAAAADg/9//////////AAAAAAAAAADA//8DAAAAAPz/GPj//////w8CAAAAAAAAgP//HwAAAADgfwDg//////8PGgAAAAAAAOD//z8AAAAA0B8Q+P//////kAcAAAAAAAD///8BAAAAwHgA9///////MwwAAAAAAID///8AAAAAfADs//n///8fAwEAAAAAAPz//wcAAADgAZD/5////38FAgAAAAAA/P//DwAAAPDBPPf5/////0EAAAAAAOD//38AAADAx/nA8f/////DAAAAAADg//9/AQAAgL8/OP//////EQAAAAAA////PwAAAP5/+vz/////AQAAAADA////YQAA4P////////8fAAAAAAD///9nAADg/////////z8AAAAA8P//PwUAAPj///////+/AAAAAOD///4DAID7////////HwQAAAD///c/AADP////////DwwABID///sHAEAB//////8/wABAAP7/4QcAgFD+/////w84ADDw/wc+AAAE4/////8/MAAc/P+BCwAA+Pz/////JwHw/f8HBwgAeP//////7wH+/38QYADA+f//////B/z/vzAcCHD//////7/8//8dHgy4+/////+P///P+QDg7+/////z/+kZPwB+/f///8OnLow/AAf6//8oAJoPfwCA/H8PAGAz+AEA6X8CAAiAPwAIHgAAEMEPAIJDAADoHwAAAADgfwgAAADYhwEBAPwDAACAAAAAAAAAAAAA';
+    const land = [];
+    {
+      const bits = atob(LAND);
+      const ROWS = 120, STEP = 180 / ROWS;
+      let bit = 0;
+      for (let i = 0; i < ROWS; i++) {
+        const lat = -90 + STEP * (i + .5);
+        const n = Math.max(1, Math.round((360 * Math.cos(lat * RAD)) / STEP));
+        for (let j = 0; j < n; j++, bit++) {
+          if (bits.charCodeAt(bit >> 3) & (1 << (bit & 7))) land.push(toVec(lat, -180 + ((j + .5) * 360) / n));
+        }
+      }
+    }
+    const buckets = [0, 1, 2, 3].map(() => ({ xy: new Float32Array(land.length * 2), n: 0 }));
+    const DOT_ALPHA = [.26, .46, .7, .95];
+    const DOT_SIZE = [.72, .86, 1, 1.14];
+
+    PLACES.forEach((p) => { p.v = toVec(p.lat, p.lon); p.sx = NaN; p.sy = NaN; });
+    const hub = PLACES[0];
+    const ARC_STEPS = 56;
+    const arcs = PLACES.slice(1).map((place, i) => {
+      const spread = Math.acos(clamp(dot(hub.v, place.v), -1, 1));
+      const lift = .05 + .2 * (spread / Math.PI);
+      const pts = [];
+      for (let k = 0; k <= ARC_STEPS; k++) {
+        const t = k / ARC_STEPS;
+        const v = slerp(hub.v, place.v, t);
+        const r = 1 + lift * Math.sin(Math.PI * t);
+        pts.push([v[0] * r, v[1] * r, v[2] * r]);
+      }
+      return { place, pts, phase: i * .21 };
+    });
+
+    const HOME = { lon: -58, lat: 27 };
+    const centerFor = (place) => {
+      if (place.hub) return HOME;
+      const v = slerp(hub.v, place.v, .56);
+      const len = Math.hypot(v[0], v[1], v[2]);
+      return { lon: Math.atan2(v[0], v[2]) / RAD, lat: clamp(Math.asin(v[1] / len) / RAD, -10, 50) };
+    };
+
+    let still = reduceMotion.matches;
+    const view = { lon: still ? HOME.lon : HOME.lon + 62, lat: HOME.lat };
+    let tween = null;
+    const startTween = (to, ms) => {
+      if (still) { view.lon = to.lon; view.lat = to.lat; tween = null; return; }
+      const delta = ((((to.lon - view.lon) % 360) + 540) % 360) - 180;
+      tween = { fromLon: view.lon, fromLat: view.lat, dLon: delta, dLat: to.lat - view.lat, t0: performance.now(), ms };
+    };
+
+    let colors = {};
+    const readColors = () => {
+      const cs = getComputedStyle(root);
+      const get = (name) => cs.getPropertyValue(name).trim();
+      colors = {
+        a: get('--globe-a'), b: get('--globe-b'), dot: get('--globe-dot'), glow: get('--globe-glow'),
+        signal: get('--signal'), hi: get('--highlight'), onHi: get('--on-highlight'), ink: get('--ink'), bg: get('--bg'), line: get('--line'),
+      };
+    };
+    readColors();
+    document.addEventListener('house:theme', () => window.requestAnimationFrame(readColors));
+
+    let size = 0, ratio = 1;
+    const resize = () => {
+      const w = canvas.clientWidth;
+      if (!w) return;
+      ratio = Math.min(window.devicePixelRatio || 1, 2);
+      size = w;
+      canvas.width = Math.round(w * ratio);
+      canvas.height = Math.round(w * ratio);
+    };
+    resize();
+    if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas); else window.addEventListener('resize', resize);
+
+    const pill = (x, y, w, h) => {
+      const r = h / 2;
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.arc(x + w - r, y + r, r, -Math.PI / 2, Math.PI / 2);
+      ctx.lineTo(x + r, y + h);
+      ctx.arc(x + r, y + r, r, Math.PI / 2, Math.PI * 1.5);
+      ctx.closePath();
+    };
+
+    const born = performance.now();
+    let ca = 1, sa = 0, cb = 1, sb = 0;
+    const out = [0, 0, 0];
+    const turn = (v) => {
+      const x = v[0] * ca + v[2] * sa;
+      const z = -v[0] * sa + v[2] * ca;
+      out[0] = x;
+      out[1] = v[1] * cb - z * sb;
+      out[2] = v[1] * sb + z * cb;
+    };
+    const tracePath = (pts, from, to, cx, cy, R) => {
+      let pen = false;
+      ctx.beginPath();
+      for (let k = from; k <= to; k++) {
+        turn(pts[k]);
+        const seen = out[2] >= 0 || out[0] * out[0] + out[1] * out[1] > 1;
+        if (!seen) { pen = false; continue; }
+        const x = cx + out[0] * R, y = cy - out[1] * R;
+        if (pen) ctx.lineTo(x, y); else { ctx.moveTo(x, y); pen = true; }
+      }
+    };
+
+    const draw = (now) => {
+      if (!size) return;
+      const cx = size / 2, cy = size / 2, R = size * .4;
+      ca = Math.cos(-view.lon * RAD); sa = Math.sin(-view.lon * RAD);
+      cb = Math.cos(view.lat * RAD); sb = Math.sin(view.lat * RAD);
+
+      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+      ctx.clearRect(0, 0, size, size);
+
+      // halo, then the body of the globe
+      let paint = ctx.createRadialGradient(cx, cy, R * .9, cx, cy, R * 1.24);
+      paint.addColorStop(0, 'rgba(' + colors.glow + ',.2)');
+      paint.addColorStop(1, 'rgba(' + colors.glow + ',0)');
+      ctx.fillStyle = paint;
+      ctx.beginPath(); ctx.arc(cx, cy, R * 1.24, 0, TAU); ctx.fill();
+
+      paint = ctx.createRadialGradient(cx - R * .38, cy - R * .42, R * .08, cx, cy, R * 1.05);
+      paint.addColorStop(0, colors.a);
+      paint.addColorStop(1, colors.b);
+      ctx.globalAlpha = .93;
+      ctx.fillStyle = paint;
+      ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.fill();
+      ctx.globalAlpha = 1;
+      ctx.lineWidth = 1; ctx.strokeStyle = colors.line; ctx.stroke();
+
+      // land
+      buckets.forEach((b) => { b.n = 0; });
+      for (let i = 0; i < land.length; i++) {
+        turn(land[i]);
+        if (out[2] <= 0) continue;
+        const b = buckets[Math.min(3, (out[2] * 4) | 0)];
+        b.xy[b.n++] = cx + out[0] * R;
+        b.xy[b.n++] = cy - out[1] * R;
+      }
+      const dotR = Math.max(.7, R / 250);
+      ctx.fillStyle = colors.dot;
+      for (let g = 0; g < 4; g++) {
+        const b = buckets[g], r = dotR * DOT_SIZE[g];
+        ctx.globalAlpha = DOT_ALPHA[g];
+        ctx.beginPath();
+        for (let i = 0; i < b.n; i += 2) { ctx.moveTo(b.xy[i] + r, b.xy[i + 1]); ctx.arc(b.xy[i], b.xy[i + 1], r, 0, TAU); }
+        ctx.fill();
+      }
+
+      // arcs out of New York
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = colors.signal;
+      arcs.forEach((arc, i) => {
+        const grown = still ? 1 : easeOut(clamp((now - born - 650 - i * 240) / 950, 0, 1));
+        if (grown <= 0) return;
+        tracePath(arc.pts, 0, Math.round(ARC_STEPS * grown), cx, cy, R);
+        ctx.globalAlpha = arc.place === currentPlace ? .9 : .5;
+        ctx.lineWidth = arc.place === currentPlace ? 1.8 : 1.15;
+        ctx.stroke();
+        if (still || grown < 1) return;
+        const head = (((now / 2800 + arc.phase) % 1.4) * ARC_STEPS);
+        const from = Math.max(0, Math.floor(head - ARC_STEPS * .16));
+        const to = Math.min(ARC_STEPS, Math.ceil(head));
+        if (to <= from) return;
+        tracePath(arc.pts, from, to, cx, cy, R);
+        ctx.globalAlpha = 1; ctx.lineWidth = 2.6; ctx.stroke();
+      });
+
+      // places
+      const fontSize = size < 440 ? 11.5 : 13.5;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      PLACES.forEach((p) => {
+        turn(p.v);
+        if (out[2] <= .03) { p.sx = NaN; p.sy = NaN; return; }
+        const x = cx + out[0] * R, y = cy - out[1] * R;
+        const fade = clamp(out[2] * 5, 0, 1);
+        const active = p === currentPlace;
+        p.sx = x; p.sy = y;
+        if (!still) {
+          const beat = ((now / 1900 + p.lon * .013) % 1 + 1) % 1;
+          ctx.beginPath(); ctx.arc(x, y, 4 + beat * (active ? 18 : 12), 0, TAU);
+          ctx.globalAlpha = (1 - beat) * .65 * fade; ctx.lineWidth = 1.2; ctx.strokeStyle = colors.signal; ctx.stroke();
+        }
+        ctx.globalAlpha = fade;
+        ctx.beginPath(); ctx.arc(x, y, p.hub ? 5.5 : 4, 0, TAU);
+        ctx.fillStyle = p.hub ? colors.hi : colors.signal; ctx.fill();
+        ctx.lineWidth = 1.5; ctx.strokeStyle = p.hub ? colors.onHi : colors.bg; ctx.stroke();
+
+        ctx.font = (active ? '600 ' : '500 ') + fontSize + 'px Jost, Futura, "Avenir Next", sans-serif';
+        const tw = ctx.measureText(p.name).width;
+        const lx = x + p.dx * (tw / 2 + 13), ly = y + p.dy * 13;
+        ctx.globalAlpha = fade * (active ? 1 : .86);
+        ctx.fillStyle = active ? colors.ink : colors.bg;
+        pill(lx - tw / 2 - 8, ly - fontSize / 2 - 5, tw + 16, fontSize + 10);
+        ctx.fill();
+        ctx.globalAlpha = fade;
+        ctx.fillStyle = active ? colors.bg : colors.ink;
+        ctx.fillText(p.name, lx, ly + .5);
+      });
+      ctx.globalAlpha = 1;
+    };
+
+    // movement: drag, glide, tour
+    let dragging = false, moved = 0, lastX = 0, lastY = 0, glideLon = 0, glideLat = 0;
+    let holdUntil = 0, tourAt = performance.now() + 6200, tourIndex = 0, lastFrame = performance.now();
+    const TOUR = ['eur', 'ind', 'mia', 'nyc'];
+
+    canvas.addEventListener('pointerdown', (event) => {
+      dragging = true; moved = 0; lastX = event.clientX; lastY = event.clientY; glideLon = 0; glideLat = 0; tween = null;
+      try { canvas.setPointerCapture(event.pointerId); } catch (err) { /* older browsers */ }
+      canvas.style.cursor = 'grabbing';
+    });
+    canvas.addEventListener('pointermove', (event) => {
+      if (!dragging) return;
+      const dx = event.clientX - lastX, dy = event.clientY - lastY;
+      lastX = event.clientX; lastY = event.clientY;
+      moved += Math.abs(dx) + Math.abs(dy);
+      const perPx = 1 / (size * .4) / RAD;
+      glideLon = -dx * perPx; glideLat = dy * perPx;
+      view.lon += glideLon;
+      view.lat = clamp(view.lat + glideLat, -70, 70);
+    });
+    const release = (event) => {
+      if (!dragging) return;
+      dragging = false;
+      canvas.style.cursor = 'grab';
+      holdUntil = performance.now() + 15000;
+      if (moved < 6 && event && event.type === 'pointerup') {
+        const box = canvas.getBoundingClientRect();
+        const px = event.clientX - box.left, py = event.clientY - box.top;
+        let best = null, bestD = 26;
+        PLACES.forEach((p) => { const d = Math.hypot(p.sx - px, p.sy - py); if (d < bestD) { best = p; bestD = d; } });
+        if (best) choosePlace(best.id, true);
+      }
+    };
+    canvas.addEventListener('pointerup', release);
+    canvas.addEventListener('pointercancel', release);
+
+    document.addEventListener('house:place', (event) => {
+      const place = placeById(event.detail.id);
+      if (!place) return;
+      if (event.detail.byUser) holdUntil = performance.now() + 15000;
+      glideLon = 0; glideLat = 0;
+      startTween(centerFor(place), event.detail.byUser ? 1200 : 1700);
+    });
+
+    let onScreen = true;
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => { onScreen = entries[0].isIntersecting; }).observe(canvas);
+    }
+    const onMotionPref = () => { still = reduceMotion.matches; if (still) { tween = null; view.lon = HOME.lon; view.lat = HOME.lat; } };
+    if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', onMotionPref);
+
+    startTween(HOME, 2100);
+    const frame = (now) => {
+      window.requestAnimationFrame(frame);
+      const dt = Math.min(64, now - lastFrame);
+      lastFrame = now;
+      if (!onScreen || document.hidden) return;
+      if (tween) {
+        const t = clamp((now - tween.t0) / tween.ms, 0, 1);
+        const e = now - born < 2400 ? easeOut(t) : easeInOut(t);
+        view.lon = tween.fromLon + tween.dLon * e;
+        view.lat = tween.fromLat + tween.dLat * e;
+        if (t >= 1) tween = null;
+      } else if (!dragging && !still) {
+        if (Math.abs(glideLon) > .01 || Math.abs(glideLat) > .01) {
+          view.lon += glideLon; view.lat = clamp(view.lat + glideLat, -70, 70);
+          glideLon *= .93; glideLat *= .9;
+        } else {
+          view.lon -= dt * .0006;
+          if (now > holdUntil && now > tourAt) {
+            choosePlace(TOUR[tourIndex % TOUR.length], false);
+            tourIndex += 1;
+            tourAt = now + 5600;
+          }
+        }
+      }
+      draw(now);
+    };
+    window.requestAnimationFrame(frame);
+  });
+
+  /* ---- hang tags swing when touched ---- */
+  feature('tags', () => {
+    $$('.hang').forEach((tag) => {
+      tag.addEventListener('pointerdown', () => {
+        tag.classList.remove('is-swinging');
+        void tag.offsetWidth;
+        tag.classList.add('is-swinging');
+      });
+      tag.addEventListener('animationend', () => tag.classList.remove('is-swinging'));
+    });
+  });
+
+  /* ---- Dial and Dine keypad ---- */
+  feature('keypad', () => {
+    const phone = $('#phone');
+    const screen = $('#dial-out');
+    const idleNote = $('#dial-idle');
+    const okNote = $('#dial-note');
+    const toneButton = $('#tone-toggle');
+    const keys = $$('.key', phone);
+    // Real touch-tone pairs: a row tone and a column tone per key.
+    const TONES = { '1': [697, 1209], '2': [697, 1336], '3': [697, 1477], '4': [770, 1209], '5': [770, 1336], '6': [770, 1477], '7': [852, 1209], '8': [852, 1336], '9': [852, 1477], '*': [941, 1209], '0': [941, 1336], '#': [941, 1477] };
+    let audio = null, tonesOn = true, digits = '', busy = false, timer = 0;
+
+    const beep = (freqs, seconds, delay) => {
+      if (!tonesOn) return;
+      const Ctor = window.AudioContext || window.webkitAudioContext;
+      if (!Ctor) return;
+      try {
+        audio = audio || new Ctor();
+        if (audio.state === 'suspended') audio.resume();
+        const t = audio.currentTime + (delay || 0);
+        const gain = audio.createGain();
+        gain.gain.setValueAtTime(0, t);
+        gain.gain.linearRampToValueAtTime(.055, t + .012);
+        gain.gain.setValueAtTime(.055, t + seconds - .03);
+        gain.gain.linearRampToValueAtTime(0, t + seconds);
+        gain.connect(audio.destination);
+        freqs.forEach((f) => {
+          const osc = audio.createOscillator();
+          osc.type = 'sine'; osc.frequency.value = f;
+          osc.connect(gain); osc.start(t); osc.stop(t + seconds + .02);
+        });
+      } catch (err) { /* sound is a nicety */ }
+    };
+    const show = (text, state) => { screen.textContent = text; screen.dataset.state = state; };
+    const reset = () => {
+      window.clearTimeout(timer);
+      digits = ''; busy = false;
+      show('Dial 1985', 'idle');
+      okNote.hidden = true; idleNote.hidden = false;
+    };
+    const light = (key) => { key.classList.add('is-lit'); window.setTimeout(() => key.classList.remove('is-lit'), 200); };
+    const press = (k) => {
+      if (busy || !TONES[k]) return;
+      beep(TONES[k], .14, 0);
+      if (screen.dataset.state !== 'typing') digits = '';
+      digits = (digits + k).slice(0, 12);
+      show(digits, 'typing');
+      if (digits === '1985') {
+        busy = true;
+        timer = window.setTimeout(() => {
+          show('Connected', 'ok');
+          idleNote.hidden = true; okNote.hidden = false;
+          beep([880], .12, 0); beep([1320], .22, .14);
+          keys.forEach((key, i) => window.setTimeout(() => light(key), i * 45));
+          busy = false;
+        }, 380);
+      } else if (digits.length >= 4) {
+        busy = true;
+        timer = window.setTimeout(() => {
+          show('Not in service', 'idle');
+          beep([480, 620], .26, 0);
+          timer = window.setTimeout(reset, 1500);
+        }, 380);
+      }
+    };
+    keys.forEach((key) => key.addEventListener('click', () => press(key.dataset.k)));
+    phone.addEventListener('keydown', (event) => {
+      if (!TONES[event.key] || event.metaKey || event.ctrlKey || event.altKey) return;
+      const key = keys.find((b) => b.dataset.k === event.key);
+      if (key) light(key);
+      press(event.key);
+    });
+    $('#dial-clear').addEventListener('click', reset);
+    toneButton.addEventListener('click', () => {
+      tonesOn = !tonesOn;
+      toneButton.setAttribute('aria-pressed', String(tonesOn));
+      toneButton.textContent = tonesOn ? 'Tones on' : 'Tones off';
+    });
+  });
+
+  /* ---- services: filter, and "Get in touch" fills the form ---- */
+  feature('services', () => {
+    const filters = $$('.filter');
+    const courses = $$('.course');
+    const count = $('#svc-count');
+    const total = $$('.dish').length;
+    const choose = (key) => {
+      let shown = 0;
+      courses.forEach((course) => {
+        const on = key === 'all' || course.dataset.cat === key;
+        course.hidden = !on;
+        course.classList.remove('is-in');
+        if (on) { shown += $$('.dish', course).length; void course.offsetWidth; course.classList.add('is-in'); }
+      });
+      filters.forEach((f) => f.setAttribute('aria-pressed', String(f.dataset.filter === key)));
+      count.textContent = key === 'all' ? 'All ' + total + ' services' : shown + ' of ' + total + ' services';
+    };
+    filters.forEach((f) => f.addEventListener('click', () => choose(f.dataset.filter)));
+
+    const form = $('#msg');
+    const ready = $('#msg-ready');
+    const select = $('#f-service');
+    $$('[data-service]').forEach((button) => {
+      button.addEventListener('click', () => {
+        select.value = button.dataset.service;
+        if (form.hidden) { ready.hidden = true; form.hidden = false; }
+        form.closest('.card').scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'center' });
+        const field = select.closest('.field');
+        field.classList.remove('is-flash');
+        void field.offsetWidth;
+        field.classList.add('is-flash');
+        window.setTimeout(() => { try { $('#f-request').focus({ preventScroll: true }); } catch (err) { /* focus is a nicety */ } }, 750);
+      });
+    });
+  });
+
+  /* ---- place cards lean toward the pointer ---- */
+  feature('place cards', () => {
+    if (!canHover.matches || reduceMotion.matches) return;
+    $$('.place').forEach((place) => {
+      const card = $('.place__card', place);
+      place.addEventListener('pointermove', (event) => {
+        const box = place.getBoundingClientRect();
+        const x = (event.clientX - box.left) / box.width - .5;
+        const y = (event.clientY - box.top) / box.height - .5;
+        card.style.setProperty('--ry', (x * 14).toFixed(2) + 'deg');
+        card.style.setProperty('--rx', (-y * 10).toFixed(2) + 'deg');
+      });
+      place.addEventListener('pointerleave', () => { card.style.removeProperty('--rx'); card.style.removeProperty('--ry'); });
+    });
+  });
+
+  /* ---- the main buttons follow the pointer a little ---- */
+  feature('magnet', () => {
+    if (!canHover.matches || reduceMotion.matches) return;
+    $$('[data-magnet]').forEach((button) => {
+      button.addEventListener('pointermove', (event) => {
+        const box = button.getBoundingClientRect();
+        const x = ((event.clientX - box.left) / box.width - .5) * 10;
+        const y = ((event.clientY - box.top) / box.height - .5) * 8;
+        button.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
+      });
+      button.addEventListener('pointerleave', () => { button.style.transform = ''; });
+    });
+  });
+
+  /* ---- copy buttons ---- */
+  feature('copy', () => {
+    $$('[data-copy]').forEach((button) => {
+      const label = button.textContent;
+      button.addEventListener('click', () => {
+        const source = $(button.dataset.copy);
+        if (!source) return;
+        const restore = () => window.setTimeout(() => { button.textContent = label; }, 1900);
+        const selectIt = () => {
+          const range = document.createRange();
+          range.selectNodeContents(source);
+          const selection = window.getSelection();
+          selection.removeAllRanges(); selection.addRange(range);
+          button.textContent = 'Selected, now copy';
+          restore();
+        };
+        if (!navigator.clipboard || !navigator.clipboard.writeText) { selectIt(); return; }
+        navigator.clipboard.writeText(source.textContent).then(() => { button.textContent = 'Copied'; restore(); }, selectIt);
+      });
+    });
+  });
+
+  /* ---- the message form ---- */
+  feature('form', () => {
+    const form = $('#msg');
+    const ready = $('#msg-ready');
+    const field = { request: $('#f-request'), service: $('#f-service'), name: $('#f-name'), email: $('#f-email'), phone: $('#f-phone') };
+    const rules = [
+      ['request', (v) => v.trim().length > 0, 'Tell us what you need.'],
+      ['name', (v) => v.trim().length > 0, 'Add your name.'],
+      ['email', (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()), 'Enter an email address we can reply to.'],
+    ];
+    const check = (only) => {
+      let firstBad = null;
+      rules.forEach(([key, ok, message]) => {
+        if (only && only !== key) return;
+        const input = field[key];
+        const good = ok(input.value);
+        input.setAttribute('aria-invalid', String(!good));
+        $('#e-' + key).textContent = good ? '' : message;
+        if (!good && !firstBad) firstBad = input;
+      });
+      return firstBad;
+    };
+    rules.forEach(([key]) => field[key].addEventListener('input', () => {
+      if (field[key].getAttribute('aria-invalid') === 'true') check(key);
+    }));
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const bad = check();
+      if (bad) { bad.focus(); return; }
+      const service = field.service.value;
+      const subject = service === 'General question' ? 'Message from the House of DiNoia website' : 'Inquiry: ' + service;
+      const text = [
+        field.request.value.trim(),
+        '',
+        'About: ' + service,
+        'Name: ' + field.name.value.trim(),
+        'Email: ' + field.email.value.trim(),
+        'Phone: ' + (field.phone.value.trim() || 'not given'),
+      ].join('\n');
+      $('#msg-text').textContent = text;
+      $('#msg-mail').href = 'mailto:info@houseofdinoia.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text.replace(/\n/g, '\r\n'));
+      form.hidden = true;
+      ready.hidden = false;
+      ready.focus({ preventScroll: true });
+      $('#msg-mail').click();
+    });
+    $('#msg-edit').addEventListener('click', () => {
+      ready.hidden = true;
+      form.hidden = false;
+      field.request.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
